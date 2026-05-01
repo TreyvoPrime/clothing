@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.DS_Store
+*.local
+*.log
+.playwright-cli
+output
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
